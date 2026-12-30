@@ -83,7 +83,7 @@ services:
       retries: 20
 
   kafka:
-    image: apache/kafka:4.3.1
+    image: apache/kafka:4.4.0
     restart: unless-stopped
     environment:
       CLUSTER_ID: S8dAXYolTGqtBkUpgcm1-g
@@ -129,7 +129,7 @@ services:
 
   # Grants each service principal its topics, then exits.
   kafka-init:
-    image: apache/kafka:4.3.1
+    image: apache/kafka:4.4.0
     entrypoint: ["bash", "/opt/atlas/init-acls.sh"]
     restart: "no"
     environment:
